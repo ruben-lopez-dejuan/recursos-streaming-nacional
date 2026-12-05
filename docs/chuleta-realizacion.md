@@ -103,7 +103,7 @@ Ojo con **Auto Mark Win**: en la vista previa, si un equipo tiene los 3 tiempos 
 
 | Pestaña | Qué tiene |
 |---|---|
-| **General** | Siempre a mano: Global Data, Comentaristas (los 4), Comentarista invitado, las dos pantallas de logos (logo Campeonato; Campeonato + logos) y Resultados: otra ronda |
+| **General** | Siempre a mano: Global Data, Comentaristas (los 4), Comentarista invitado, las dos pantallas de logos (logo Campeonato; Campeonato + logos), Resultados: otra ronda, LowerThird, EventLabel y Carrusel asociaciones |
 | **Rondas 1-2** | Ronda: tiempos 3-4 personas, Ficha izquierda 1 y 2, Ficha derecha 1 y 2, Resultados: ronda actual, Penalización +2 y DNF |
 | **Finales** | Final: clasificación, Final: tiempos abajo, Ficha final 1 y 2 (a la derecha), Resultados: final actual, Penalización +2 y DNF |
 | **Copa de España** | Copa: cuadro completo, Copa octavos 1 a 4, cuartos 1 a 4, semifinal 1 y 2, 3er puesto, final, Penalización +2 y DNF |
@@ -130,6 +130,7 @@ Ojo con **Auto Mark Win**: en la vista previa, si un equipo tiene los 3 tiempos 
 | Copa: cuadro completo y los doce partidos | Copa de España | Ver el apartado Copa de España, arriba |
 | Pantalla: logo Campeonato | Logo del Campeonato a pantalla completa | Pausas |
 | Pantalla: Campeonato + logos | Logo del Campeonato grande y, debajo en fila, AES, Euskalcubing, Barakaldo y WCA (Logos 2, 5, 6 y 4) | Cada logo: 19 × 14 de tamaño, Position Y 30 y Position X −31,5 / −10,5 / 10,5 / 31,5. Position X e Y se miden en % de pantalla desde el centro. **No usar Logo 3**: su Position X no funciona. Los huecos vacíos no salen. Si está al aire, los cambios no llegan bien al Output hasta pulsar **Update** |
+| Carrusel asociaciones | Logo pequeño abajo a la derecha que va cambiando cada 5 s: AES, Euskalcubing, Barakaldo y WCA, con fundido | Plantilla Logos, solo Logo 1 visible (URL `logos/carrusel-asociaciones.svg`), 16 × 10 de tamaño, Position X 39, Position Y 40. Se puede dejar al aire encima de otros gráficos; si tapa algo, bajar el tamaño o moverlo. El orden y los segundos se cambian en `logos/generar_carrusel.py` (luego `python generar_carrusel.py` y subir) |
 | Comentaristas (los 4) | Arián Martín, Dani Gracia, Eder Olivencia y Óscar Pérez | Los cuatro a la vez. Si un campo se deja vacío, ese rótulo no sale y los demás se recolocan |
 | Comentarista invitado | Un nombre que se va cambiando | Escribirlo en **Caster 1** y Tab antes de emitir; si ya está al aire, pulsar **Update**. Para sacarlo con los comentaristas que estén ese rato, poner sus nombres en Caster 2 a 4. Ahora dice "Nombre Invitado": cambiarlo siempre |
 | Penalización +2 | Rótulo dorado PLUS 2 en el centro | Con Position Y se sube o se baja |
