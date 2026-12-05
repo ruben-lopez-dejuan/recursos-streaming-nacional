@@ -36,6 +36,7 @@ https://raw.githubusercontent.com/ruben-lopez-dejuan/recursos-streaming-nacional
 | `euskalcubing-horizontal.svg` | Euskalcubing, en color |
 | `barakaldo-horizontal.png`, `barakaldo-vertical.png` | Barakaldo Ciudad·Hiria, versión para fondo oscuro de su manual de identidad |
 | `wca-horizontal.svg`, `wca-simbolo.svg` | World Cube Association |
+| `carrusel-asociaciones.svg` | Carrusel animado: AES, Euskalcubing, Barakaldo y WCA, uno cada 5 s con fundido. Se regenera con `python generar_carrusel.py` |
 
 ## Banderas
 
